@@ -1,6 +1,7 @@
 # visual-style-spec
 
 [![CI](https://github.com/SJLH2004/visual-style-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/SJLH2004/visual-style-spec/actions/workflows/ci.yml)
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 **一份可执行的视觉审美规范：三类画面风格 + 调色倾向 + 配色规则 + 载体偏好 + 避坑清单。**
