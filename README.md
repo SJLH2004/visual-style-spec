@@ -6,6 +6,12 @@
 
 **一份可执行的视觉审美规范：三类画面风格 + 调色倾向 + 配色规则 + 载体偏好 + 避坑清单。**
 
+### English overview
+
+An executable visual style guide: three picture styles (anti-polish realism / Rembrandt
+lighting / pure-black single-line blueprint), colour-grading instincts, palette rules,
+ticket/stamp poster conventions, and an explicit avoid-list.
+
 不是灵感板，是**判断题标准**——每次只选一种风格，说清为什么选它，然后执行。
 写给中文海报 / 修图 / 动态视觉 / 文创设计的工作流，可当 agent skill 用，也可当评审清单。
 
